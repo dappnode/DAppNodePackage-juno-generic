@@ -18,5 +18,11 @@
       "description": "WebSocket RPC endpoint for StarkNet Sepolia",
       "port": 6061
     }
-  ]
+  ],
+  "nodes": {
+    "juno": {
+      "network": "starknet-sepolia",
+      "requires": [{ "network": "sepolia", "role": "execution" }]
+    }
+  }
 }

@@ -18,5 +18,11 @@
       "description": "WebSocket RPC endpoint for StarkNet",
       "port": 6061
     }
-  ]
+  ],
+  "nodes": {
+    "juno": {
+      "network": "starknet",
+      "requires": [{ "network": "mainnet", "role": "execution" }]
+    }
+  }
 }

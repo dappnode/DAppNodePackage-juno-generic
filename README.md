@@ -97,6 +97,10 @@ The package uses Docker named volumes for data persistence:
 - **Data location**: `/var/lib/juno` (inside container)
 - **Persistence**: Data persists across container restarts and updates
 
+## Node status report
+
+The package reports its sync status (snapshot download and extraction, database migration, blocks left to the chain head, whether Juno is synced, the block last verified on Ethereum) through its Docker healthcheck, which the Dappnode dashboard reads. Juno counts as synced only when it is at the chain head by its own account and its latest block is at most 5 minutes old. The script is [`juno/node-status.sh`](juno/node-status.sh), installed as `/usr/local/bin/node-status`; its tests are in [`test/node_status_test.sh`](test/node_status_test.sh) (`sh test/node_status_test.sh`, with `dappnode/staker-package-scripts` checked out next to this repository).
+
 ## WebSocket Interface
 
 This package includes WebSocket support for real-time interactions with the Starknet network. The WebSocket server runs on port 6061 by default and supports:
