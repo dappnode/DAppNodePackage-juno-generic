@@ -39,5 +39,12 @@
       "description": "WebSocket RPC endpoint for StarkNet",
       "port": 6061
     }
-  ]
+  ],
+  "nodes": {
+    "juno": {
+      "role": "node",
+      "probe": { "kind": "status-report", "maxHeadAgeSeconds": 300 },
+      "report": "healthcheck"
+    }
+  }
 }
