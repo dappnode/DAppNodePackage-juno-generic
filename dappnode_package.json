@@ -14,7 +14,7 @@
   "upstream": [
     {
       "repo": "NethermindEth/juno",
-      "version": "v0.16.2",
+      "version": "v0.17.2",
       "arg": "UPSTREAM_VERSION"
     }
   ],
